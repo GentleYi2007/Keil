@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"oiiaii\startup_stm32f103xb.o"
+"oiiaii\main.o"
+"oiiaii\gpio.o"
+"oiiaii\stm32f1xx_it.o"
+"oiiaii\stm32f1xx_hal_msp.o"
+"oiiaii\stm32f1xx_hal_gpio_ex.o"
+"oiiaii\stm32f1xx_hal.o"
+"oiiaii\stm32f1xx_hal_rcc.o"
+"oiiaii\stm32f1xx_hal_rcc_ex.o"
+"oiiaii\stm32f1xx_hal_gpio.o"
+"oiiaii\stm32f1xx_hal_dma.o"
+"oiiaii\stm32f1xx_hal_cortex.o"
+"oiiaii\stm32f1xx_hal_pwr.o"
+"oiiaii\stm32f1xx_hal_flash.o"
+"oiiaii\stm32f1xx_hal_flash_ex.o"
+"oiiaii\stm32f1xx_hal_exti.o"
+"oiiaii\system_stm32f1xx.o"
+--strict --scatter "oiiaii\oiiaii.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "oiiaii.map" -o oiiaii\oiiaii.axf
